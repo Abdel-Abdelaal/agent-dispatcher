@@ -17,7 +17,7 @@ repos:
         args: [--fix]
       - id: ruff-format
   - repo: https://github.com/commitizen-tools/commitizen
-    rev: 57217c394fff5064bedd48421fe4b6f5f73aad47 # v4.19.2
+    rev: fb3d172721d67324b2b85cce07abe9caa3cea492 # v4.20.1
     hooks:
       - id: commitizen
         stages: [commit-msg]
